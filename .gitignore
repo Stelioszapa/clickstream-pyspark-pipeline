@@ -1,0 +1,13 @@
+# data layers & Spark artefacts (large / regenerable)
+/data/
+/spark-events/
+/spark-warehouse/
+metastore_db/
+derby.log
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/

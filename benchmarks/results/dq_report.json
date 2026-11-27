@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-11-27T10:49:31+00:00",
+  "elapsed_seconds": 148.0,
+  "raw_rows": 42000000,
+  "silver_rows": 41530448,
+  "quarantine_rows": 469552,
+  "quarantine_rate_pct": 1.118,
+  "violations_by_rule": {
+    "non_positive_price": 155136,
+    "null_product_id": 105006,
+    "invalid_event_type": 104921,
+    "null_user_id": 104867,
+    "malformed_row": 8398
+  },
+  "quarantine_by_primary_reason": {
+    "non_positive_price": 146423,
+    "null_product_id": 104979,
+    "invalid_event_type": 104901,
+    "null_user_id": 104851,
+    "malformed_row": 8398
+  },
+  "injected_defects_caught": {
+    "invalid_event_type": 104921,
+    "negative_price": 104948,
+    "null_product_id": 105006,
+    "null_user_id": 104867
+  },
+  "silver_country_share_pct": {
+    "GR": 68.12,
+    "DE": 14.75,
+    "FR": 6.14,
+    "IT": 3.25,
+    "ES": 1.97,
+    "NL": 1.32,
+    "PL": 0.92,
+    "RO": 0.72,
+    "PT": 0.54,
+    "SE": 0.42,
+    "BE": 0.34,
+    "AT": 0.3,
+    "CZ": 0.24,
+    "HU": 0.19,
+    "BG": 0.17,
+    "DK": 0.15,
+    "FI": 0.13,
+    "IE": 0.12,
+    "SK": 0.1,
+    "HR": 0.09
+  }
+}

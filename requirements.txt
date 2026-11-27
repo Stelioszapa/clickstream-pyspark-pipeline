@@ -1,0 +1,8 @@
+pyspark>=3.5,<4.1
+pyarrow>=14
+pandas>=2.0
+matplotlib>=3.7
+pytest>=7.4
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.0

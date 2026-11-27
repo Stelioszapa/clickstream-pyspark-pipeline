@@ -1,0 +1,13 @@
+variant,query,repeat,aqe,skew,wall_s,app_id,n_stages,n_tasks,shuffle_write_bytes,shuffle_write_records,shuffle_read_bytes,memory_spill_bytes,disk_spill_bytes,max_task_s,straggler_stage_max_s,straggler_stage_median_s,straggler_ratio
+naive/rdd_groupByKey,query_a,1,False,zipf,96.294,local-1795781032654,2,58,182790431,3360,182790431,658505728,281476364,6.032,4.955,0.74,6.7
+naive/rdd_groupByKey,query_b,1,False,zipf,12.064,local-1795781032654,3,74,14680332,84560,14680332,7340032,19924350,0.631,0.503,0.311,1.62
+naive/rdd_groupByKey,query_a,2,False,zipf,93.369,local-1795781157997,2,58,182793640,3360,182793640,552599552,277332833,4.898,4.898,0.748,6.55
+naive/rdd_groupByKey,query_b,2,False,zipf,10.784,local-1795781157997,3,74,14676671,84557,14676671,0,19927940,0.52,0.405,0.28,1.45
+combiner/rdd_reduceByKey,query_a,1,False,zipf,81.004,local-1795781272544,2,58,1753111,3360,1753111,1048576,315029,4.616,0.035,0.021,1.63
+combiner/rdd_reduceByKey,query_b,1,False,zipf,7.111,local-1795781272544,3,74,14170393,84557,14170393,0,0,0.41,0.282,0.149,1.89
+combiner/rdd_reduceByKey,query_a,2,False,zipf,84.149,local-1795781370260,2,58,1752992,3360,1752992,1048576,315414,4.978,0.041,0.022,1.82
+combiner/rdd_reduceByKey,query_b,2,False,zipf,6.852,local-1795781370260,3,74,14170393,84557,14170393,0,0,0.423,0.281,0.146,1.92
+salted/rdd_groupByKey,query_a,1,False,zipf,116.58,local-1795781472119,3,74,206341870,13999,206341870,396361728,292449953,6.062,1.05,0.907,1.16
+salted/rdd_groupByKey,query_b,1,False,zipf,17.54,local-1795781472119,5,106,33700431,279401,33700431,39845888,45695303,0.819,0.819,0.691,1.19
+salted/rdd_groupByKey,query_a,2,False,zipf,115.926,local-1795781616213,3,74,206360043,13999,206360043,440401920,291065523,6.182,1.005,0.923,1.09
+salted/rdd_groupByKey,query_b,2,False,zipf,17.408,local-1795781616213,5,106,33703721,279404,33703721,0,45104632,0.756,0.756,0.677,1.12

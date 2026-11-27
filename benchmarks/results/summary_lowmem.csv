@@ -1,0 +1,7 @@
+variant,query,aqe,skew,wall_s,shuffle_write_bytes,shuffle_write_records,shuffle_read_bytes,memory_spill_bytes,disk_spill_bytes,max_task_s,straggler_stage_max_s,straggler_stage_median_s,straggler_ratio,n_tasks
+naive/rdd_groupByKey,query_a,False,zipf,94.8315,182792035.5,3360.0,182792035.5,605552640.0,279404598.5,5.465,4.9265,0.744,6.625,58.0
+combiner/rdd_reduceByKey,query_a,False,zipf,82.57650000000001,1753051.5,3360.0,1753051.5,1048576.0,315221.5,4.797,0.038000000000000006,0.0215,1.725,58.0
+salted/rdd_groupByKey,query_a,False,zipf,116.253,206350956.5,13999.0,206350956.5,418381824.0,291757738.0,6.122,1.0274999999999999,0.915,1.125,74.0
+naive/rdd_groupByKey,query_b,False,zipf,11.424,14678501.5,84558.5,14678501.5,3670016.0,19926145.0,0.5755,0.454,0.2955,1.5350000000000001,74.0
+combiner/rdd_reduceByKey,query_b,False,zipf,6.9815000000000005,14170393.0,84557.0,14170393.0,0.0,0.0,0.4165,0.2815,0.1475,1.9049999999999998,74.0
+salted/rdd_groupByKey,query_b,False,zipf,17.474,33702076.0,279402.5,33702076.0,19922944.0,45399967.5,0.7875,0.7875,0.6839999999999999,1.155,106.0
